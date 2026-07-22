@@ -1,0 +1,10 @@
+video_name,scenario,label,description,line_y,max_frames,wrong_way_direction,source,kaggle_dataset
+cctv052x2004080516x01638.avi,anormal_temporal_behavior,Anormal,Kaggle alt küme videosu; prototip çıktısı riskli yaklaşma ve zamansal davranış göstergeleri içerir.,,300,off,kaggle,aryashah2k/highway-traffic-videos-dataset
+cctv052x2004080516x01639.avi,normal_traffic_behavior,Normal,Kaggle alt küme videosu; prototip çalışmada anormal zamansal hareket olayı tespit edilmemiştir.,,300,off,kaggle,aryashah2k/highway-traffic-videos-dataset
+cctv052x2004080516x01640.avi,normal_traffic_behavior,Normal,Kaggle alt küme videosu; prototip çalışmada anormal zamansal hareket olayı tespit edilmemiştir.,,300,off,kaggle,aryashah2k/highway-traffic-videos-dataset
+cctv052x2004080516x01641.avi,anormal_temporal_behavior,Anormal,Kaggle alt küme videosu; prototip çıktısı riskli yaklaşma ve zamansal davranış göstergeleri içerir.,,300,off,kaggle,aryashah2k/highway-traffic-videos-dataset
+cctv052x2004080516x01642.avi,normal_traffic_behavior,Normal,Kaggle alt küme videosu; prototip çalışmada anormal zamansal hareket olayı tespit edilmemiştir.,,300,off,kaggle,aryashah2k/highway-traffic-videos-dataset
+cctv052x2004080516x01643.avi,normal_traffic_behavior,Normal,Kaggle alt küme videosu; prototip çalışmada anormal zamansal hareket olayı tespit edilmemiştir.,,300,off,kaggle,aryashah2k/highway-traffic-videos-dataset
+cctv052x2004080516x01644.avi,normal_traffic_behavior,Normal,Kaggle alt küme videosu; prototip çalışmada anormal zamansal hareket olayı tespit edilmemiştir.,,300,off,kaggle,aryashah2k/highway-traffic-videos-dataset
+cctv052x2004080516x01645.avi,anormal_temporal_behavior,Anormal,Kaggle alt küme videosu; prototip çıktısı riskli yaklaşma ve göreli yüksek hız göstergeleri içerir.,,300,off,kaggle,aryashah2k/highway-traffic-videos-dataset
+traffic_sample.mp4,anormal_temporal_behavior,Anormal,Daha net demo videosu; prototip çıktısı göreli yüksek hız ve riskli hareket göstergelerini açıklamalı kanıtlarla gösterir.,420,300,off,local,local-demo-video

@@ -1,0 +1,18 @@
+{
+  "name": "Detection of Traffic Anomaly (DoTA)",
+  "role": "main_final_dataset",
+  "source_url": "https://github.com/MoonBlvd/Detection-of-Traffic-Anomaly",
+  "project_fit": "Video-based normal/anormal traffic behavior analysis, traffic anomaly detection, abnormal driving events, online action detection, and evidence-based behavior reporting.",
+  "why_selected": [
+    "Main project goal is normal/anormal traffic behavior analysis.",
+    "Dataset is designed for traffic anomaly and abnormal driving event research.",
+    "Annotations support event type, temporal window, anomaly object, and tracking-based explanation."
+  ],
+  "intended_subset": {
+    "normal_videos": 5,
+    "near_collision_examples": 5,
+    "risky_movement_or_sudden_stop_examples": 5,
+    "accident_or_collision_examples": 5
+  },
+  "status": "planned_for_final_academic_evaluation"
+}

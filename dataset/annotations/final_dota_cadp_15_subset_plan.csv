@@ -1,0 +1,16 @@
+video_name,scenario,label,description,line_y,max_frames,wrong_way_direction,source,kaggle_dataset
+dota_normal_001.mp4,normal_traffic_behavior,Normal,DoTA final subset normal traffic video; no clear abnormal temporal movement expected.,,300,off,dota,DoTA
+dota_normal_002.mp4,normal_traffic_behavior,Normal,DoTA final subset normal traffic video; no clear abnormal temporal movement expected.,,300,off,dota,DoTA
+dota_normal_003.mp4,normal_traffic_behavior,Normal,DoTA final subset normal traffic video; no clear abnormal temporal movement expected.,,300,off,dota,DoTA
+dota_normal_004.mp4,normal_traffic_behavior,Normal,DoTA final subset normal traffic video; no clear abnormal temporal movement expected.,,300,off,dota,DoTA
+dota_normal_005.mp4,normal_traffic_behavior,Normal,DoTA final subset normal traffic video; no clear abnormal temporal movement expected.,,300,off,dota,DoTA
+dota_abnormal_001.mp4,anormal_temporal_behavior,Anormal,DoTA final subset abnormal traffic video; clear temporal anomaly or risky behavior should be visible.,,300,off,dota,DoTA
+dota_abnormal_002.mp4,anormal_temporal_behavior,Anormal,DoTA final subset abnormal traffic video; clear temporal anomaly or risky behavior should be visible.,,300,off,dota,DoTA
+dota_abnormal_003.mp4,anormal_temporal_behavior,Anormal,DoTA final subset abnormal traffic video; clear temporal anomaly or risky behavior should be visible.,,300,off,dota,DoTA
+dota_abnormal_004.mp4,anormal_temporal_behavior,Anormal,DoTA final subset abnormal traffic video; clear temporal anomaly or risky behavior should be visible.,,300,off,dota,DoTA
+dota_abnormal_005.mp4,anormal_temporal_behavior,Anormal,DoTA final subset abnormal traffic video; clear temporal anomaly or risky behavior should be visible.,,300,off,dota,DoTA
+cadp_accident_001.mp4,anormal_temporal_behavior,Anormal,CADP supporting accident video; clear collision or accident evidence should be visible.,,300,off,cadp,CADP
+cadp_accident_002.mp4,anormal_temporal_behavior,Anormal,CADP supporting accident video; clear collision or accident evidence should be visible.,,300,off,cadp,CADP
+cadp_accident_003.mp4,anormal_temporal_behavior,Anormal,CADP supporting accident video; clear collision or accident evidence should be visible.,,300,off,cadp,CADP
+cadp_accident_004.mp4,anormal_temporal_behavior,Anormal,CADP supporting accident video; clear collision or accident evidence should be visible.,,300,off,cadp,CADP
+cadp_accident_005.mp4,anormal_temporal_behavior,Anormal,CADP supporting accident video; clear collision or accident evidence should be visible.,,300,off,cadp,CADP

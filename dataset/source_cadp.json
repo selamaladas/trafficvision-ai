@@ -1,0 +1,17 @@
+{
+  "name": "CCTV Traffic Camera Accident Dataset (CADP)",
+  "role": "supporting_final_dataset",
+  "source_url": "https://ankitshah009.github.io/accident_forecasting_traffic_camera.html",
+  "paper_url": "https://arxiv.org/abs/1809.05782",
+  "project_fit": "Clear CCTV-style accident, collision, and accident-forecasting examples for visual defense evidence.",
+  "reported_size": {
+    "traffic_camera_videos": 230,
+    "accident_segments": 1416
+  },
+  "intended_use": [
+    "collision_or_accident_examples",
+    "near_collision_examples",
+    "sudden_stop_before_impact_examples"
+  ],
+  "status": "planned_as_supporting_dataset"
+}

@@ -1,0 +1,8 @@
+{
+  "dataset_name": "Ready CCTV + Demo Traffic Behavior Dataset",
+  "total_videos": 31,
+  "normal_videos": 28,
+  "anormal_videos": 3,
+  "metadata": "dataset\\ready_traffic_dataset\\annotations\\ready_dataset_metadata.csv",
+  "videos_root": "dataset\\ready_traffic_dataset\\videos"
+}
